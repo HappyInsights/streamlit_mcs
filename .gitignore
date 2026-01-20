@@ -1,0 +1,14 @@
+# Secrets / API keys
+*.json
+.streamlit/
+*.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
